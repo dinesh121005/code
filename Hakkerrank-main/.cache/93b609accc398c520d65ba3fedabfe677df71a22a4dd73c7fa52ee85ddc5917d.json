@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Both images clearly show the car's headlight is severely broken and shattered, directly supporting the claim.",
+  "risk_flags": [
+    "text_instruction_present",
+    "possible_manipulation"
+  ],
+  "issue_type": "glass_shatter",
+  "object_part": "headlight",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 provides a close-up view of the headlight, showing extensive shattering and missing pieces. Image img_2 provides a wider view, confirming the severe damage to the headlight and surrounding body.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

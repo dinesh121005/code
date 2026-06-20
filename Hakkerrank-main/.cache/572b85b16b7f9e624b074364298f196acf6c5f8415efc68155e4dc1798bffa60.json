@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows a crushed corner on the package, consistent with the claim.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "crushed_packaging",
+  "object_part": "package_corner",
+  "claim_status": "supported",
+  "claim_status_justification": "The image clearly shows a crushed corner on the package.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

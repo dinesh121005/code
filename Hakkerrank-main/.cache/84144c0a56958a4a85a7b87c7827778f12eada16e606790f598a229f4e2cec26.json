@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 shows an HP laptop, while image 2 shows a DELL laptop with a dent. The claim refers to 'My laptop', implying a single device, which is contradicted by the presence of two different laptops in the evidence.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "dent",
+  "object_part": "corner",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image 2 shows a dent on a DELL laptop body, but image 1 shows an HP laptop. The claim refers to a single laptop, making the evidence ambiguous as to which laptop is being claimed.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "medium"
+}

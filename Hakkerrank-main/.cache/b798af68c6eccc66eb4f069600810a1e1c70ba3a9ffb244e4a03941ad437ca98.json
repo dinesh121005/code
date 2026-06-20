@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the laptop screen with extensive shattering, supporting the claim.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "glass_shatter",
+  "object_part": "screen",
+  "claim_status": "supported",
+  "claim_status_justification": "The laptop screen in img_1 shows a clear impact point with radiating cracks, consistent with a shattered screen.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

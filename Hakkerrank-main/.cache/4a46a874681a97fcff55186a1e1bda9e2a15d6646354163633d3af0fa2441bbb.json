@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Images depict two different laptops, making it unclear which one is the claimed object and if the damage applies to it.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch"
+  ],
+  "issue_type": "glass_shatter",
+  "object_part": "screen",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image 1 shows an intact screen on a rose gold laptop. Image 2 shows a severely shattered screen on a silver laptop. The images depict different objects, making it impossible to confirm the claim for a single laptop.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

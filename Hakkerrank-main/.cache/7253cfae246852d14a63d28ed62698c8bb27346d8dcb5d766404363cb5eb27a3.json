@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Images clearly show the exterior of the package and the interior contents, allowing for assessment of the claimed damage.",
+  "risk_flags": [
+    "text_instruction_present",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "contents",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Image img_2 shows the package contents, and none of the visible items appear broken or damaged.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

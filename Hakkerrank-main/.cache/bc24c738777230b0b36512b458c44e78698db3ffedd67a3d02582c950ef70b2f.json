@@ -1,0 +1,22 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image img_1 clearly shows a torn package side. However, images img_2 and img_3 are irrelevant to the claimed package, and no image provides sufficient evidence to confirm missing contents from the package.",
+  "risk_flags": [
+    "wrong_object",
+    "damage_not_visible",
+    "possible_manipulation",
+    "non_original_image",
+    "text_instruction_present",
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "torn_packaging",
+  "object_part": "package_side",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image img_1 supports the claim of a torn package side. However, the claim of missing contents cannot be verified as no image provides sufficient evidence. Images img_2 and img_3 are not of the claimed package.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

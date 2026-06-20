@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image displays a scooter with scratches on its side body panel, not a car's front bumper as claimed.",
+  "risk_flags": [
+    "wrong_object",
+    "wrong_object_part",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image shows a scooter with scratches on its side body, which contradicts the claim of a scratched car front bumper.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

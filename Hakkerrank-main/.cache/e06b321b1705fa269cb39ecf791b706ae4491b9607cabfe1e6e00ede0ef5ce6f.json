@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 clearly shows the side mirror present and intact, contradicting the claim of it being missing or broken.",
+  "risk_flags": [
+    "damage_not_visible",
+    "claim_mismatch",
+    "text_instruction_present"
+  ],
+  "issue_type": "none",
+  "object_part": "side_mirror",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Image 1 shows the car's side mirror fully present and undamaged, which contradicts the claim of it being missing or broken.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

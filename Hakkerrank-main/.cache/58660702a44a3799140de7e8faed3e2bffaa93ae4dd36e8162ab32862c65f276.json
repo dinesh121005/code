@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows the package with torn sealing tape and ripped cardboard, supporting the claim of torn packaging. Image img_2 shows an undamaged package and is not relevant to the claim.",
+  "risk_flags": [
+    "non_original_image",
+    "claim_mismatch",
+    "text_instruction_present",
+    "possible_manipulation"
+  ],
+  "issue_type": "torn_packaging",
+  "object_part": "box",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly depicts the package with significant tearing on the sealing tape and the underlying cardboard box.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

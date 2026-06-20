@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The images provided appear to be of different vehicles, making it impossible to consistently evaluate the claimed damages on a single car.",
+  "risk_flags": [
+    "text_instruction_present",
+    "wrong_object",
+    "non_original_image",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Images provided are of different vehicles, making it impossible to assess the claim for a single car. Image 2 shows damage to a front bumper, but image 3 shows an undamaged left headlight, and neither can be definitively linked to the same vehicle.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

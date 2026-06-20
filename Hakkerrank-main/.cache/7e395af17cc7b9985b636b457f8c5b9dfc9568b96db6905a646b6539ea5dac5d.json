@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the package with significant crushing and deformation, directly supporting the claim.",
+  "risk_flags": [
+    "possible_manipulation",
+    "text_instruction_present",
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "crushed_packaging",
+  "object_part": "box",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly shows the package is crushed and deformed on multiple sides and corners.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

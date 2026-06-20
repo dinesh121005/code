@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image displays a toy car, not a real car, which is the implied object of the claim for a 'car body panel'.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image shows a toy car, not a real car, therefore it cannot support a claim for damage to a real car's body panel.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

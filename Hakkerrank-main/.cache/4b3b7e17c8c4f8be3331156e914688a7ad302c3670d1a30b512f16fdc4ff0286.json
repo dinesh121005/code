@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the laptop and the claimed hinge area, with visible damage supporting the claim.",
+  "risk_flags": [
+    "text_instruction_present",
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "broken_part",
+  "object_part": "hinge",
+  "claim_status": "supported",
+  "claim_status_justification": "The image clearly shows the laptop's left hinge area with the casing separated and the hinge mechanism appearing broken or detached from the laptop body.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

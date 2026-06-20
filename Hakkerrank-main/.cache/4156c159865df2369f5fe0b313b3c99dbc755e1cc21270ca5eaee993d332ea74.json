@@ -1,0 +1,20 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Images depict two different packages, making it impossible to determine which package the claim refers to. Image 1 shows an undamaged package with text instructions, while Image 2 shows a crushed package.",
+  "risk_flags": [
+    "text_instruction_present",
+    "possible_manipulation",
+    "wrong_object",
+    "user_history_risk"
+  ],
+  "issue_type": "crushed_packaging",
+  "object_part": "box",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image 1 shows an undamaged package, contradicting the claim for that package. Image 2 shows a crushed package. However, the images depict two different packages, making it impossible to confirm the claim for the specific package in question.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

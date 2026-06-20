@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Both images clearly show the rear of the car, including the bumper and surrounding areas, allowing for assessment.",
+  "risk_flags": [
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "rear_bumper",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Image 2 clearly shows the rear bumper without any visible damage. Image 1 shows dents on the rear quarter panel, not the bumper.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

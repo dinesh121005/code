@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image is too blurry to clearly inspect the car's door panel for a dent.",
+  "risk_flags": [
+    "blurry_image",
+    "damage_not_visible"
+  ],
+  "issue_type": "unknown",
+  "object_part": "door",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The image is too blurry to confirm or deny the presence of a dent on the car's door panel.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

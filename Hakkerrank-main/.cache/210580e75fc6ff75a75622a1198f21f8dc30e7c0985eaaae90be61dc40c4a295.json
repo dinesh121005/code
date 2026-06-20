@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows extensive damage to the rear bumper and trunk area of the car, directly supporting the claim.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "broken_part",
+  "object_part": "rear_bumper",
+  "claim_status": "supported",
+  "claim_status_justification": "The image displays severe damage to the rear of the car, including a heavily dented and broken rear bumper, consistent with the customer's claim of a dent in the rear bumper area.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

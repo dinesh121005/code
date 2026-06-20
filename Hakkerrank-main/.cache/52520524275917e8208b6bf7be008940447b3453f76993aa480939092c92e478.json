@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Both images are stock photos or staged media and do not provide original visual evidence for the customer's specific claim.",
+  "risk_flags": [
+    "non_original_image",
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "glass_shatter",
+  "object_part": "screen",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Both img_1 and img_2 depict a severely broken laptop screen, consistent with the claim. However, img_1 appears to be a staged photo or video still (indicated by 'LIVE' and 'CHANNEL 8' overlays), and img_2 is clearly a stock photo (iStock logo visible). Neither image provides valid, original evidence for the customer's specific laptop.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "high"
+}

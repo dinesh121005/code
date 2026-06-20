@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows a significant crack on the car's windshield, directly supporting the claim.",
+  "risk_flags": [
+    "user_history_risk"
+  ],
+  "issue_type": "crack",
+  "object_part": "windshield",
+  "claim_status": "supported",
+  "claim_status_justification": "The image displays a large impact point with extensive radiating cracks across the windshield.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

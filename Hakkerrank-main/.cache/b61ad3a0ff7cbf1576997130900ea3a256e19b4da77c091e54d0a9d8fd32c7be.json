@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 shows an open box filled with packing material, but the absence of the claimed product is not clearly visible. Image 2 shows a closed box and is irrelevant to the claim of missing contents.",
+  "risk_flags": [
+    "damage_not_visible",
+    "manual_review_required"
+  ],
+  "issue_type": "missing_part",
+  "object_part": "contents",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The images do not clearly show the absence of the claimed product within the package. Image 1 shows packing material, but it is unclear if the item is truly missing or just obscured. Image 2 is irrelevant.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": true,
+  "severity": "unknown"
+}

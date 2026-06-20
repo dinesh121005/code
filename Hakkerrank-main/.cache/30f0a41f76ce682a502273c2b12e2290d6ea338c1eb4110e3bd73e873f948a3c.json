@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image clearly shows a large, dark stain on the package, consistent with the claim, but the presence of a \"dreamstime\" watermark indicates it is not an original image, thus failing the evidence standard.",
+  "risk_flags": [
+    "non_original_image",
+    "user_history_risk"
+  ],
+  "issue_type": "stain",
+  "object_part": "box",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The image shows a dark stain consistent with the claim, but the \"dreamstime\" watermark indicates it is not an original image and therefore cannot be used as valid evidence to support the claim.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

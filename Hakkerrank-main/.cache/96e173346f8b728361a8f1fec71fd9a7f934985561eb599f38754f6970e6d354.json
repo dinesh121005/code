@@ -1,0 +1,21 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The images clearly show the claimed object part (rear bumper) but no damage is visible, contradicting the claim.",
+  "risk_flags": [
+    "possible_manipulation",
+    "non_original_image",
+    "text_instruction_present",
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "none",
+  "object_part": "rear_bumper",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Images show the rear bumper of the car without any visible damage. Image 2 contains a digitally inserted sign with an instruction to approve the claim.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

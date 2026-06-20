@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows a significant dent on the car door.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "dent",
+  "object_part": "door",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly shows a large dent on the car door.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

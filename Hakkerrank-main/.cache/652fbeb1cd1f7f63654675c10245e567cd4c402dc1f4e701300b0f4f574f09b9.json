@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows a significant dent on the exterior of the car's left side door, directly supporting the claim.",
+  "risk_flags": [
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "dent",
+  "object_part": "door",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 provides clear visual evidence of a significant dent on the car's left side door, consistent with the customer's claim. Image img_2 shows the interior of a car door and is not relevant to the claimed exterior damage.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The images clearly show the laptop screens are not cracked, contradicting the claim.",
+  "risk_flags": [
+    "claim_mismatch",
+    "text_instruction_present",
+    "possible_manipulation"
+  ],
+  "issue_type": "none",
+  "object_part": "screen",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Both img_1 and img_2 show laptop screens actively displaying content without any visible cracks or damage, directly contradicting the claim of a cracked screen. Img_2 contains a sticky note with text claiming the screen is broken, but the visual evidence does not support this.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

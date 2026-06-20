@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 is blurry and does not show any details of a dent. Image 2 clearly shows a dent on a car door, but the car in image 2 is a different model/type than the car in image 1. The customer stated both photos are of the same car from different distances, which is contradicted by the visual evidence of two distinct vehicles. This inconsistency means the images do not reliably ground the claim in a single claimed object.",
+  "risk_flags": [
+    "blurry_image",
+    "wrong_object",
+    "claim_mismatch"
+  ],
+  "issue_type": "dent",
+  "object_part": "door",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The customer claims a dent on 'my car' and provided two images. Image 1 is too blurry to assess. Image 2 shows a dent on a car door, but the car in image 2 is visually distinct from the car in image 1. This contradicts the customer's statement that both images are of the same car, making it impossible to confirm the claim for a specific vehicle.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

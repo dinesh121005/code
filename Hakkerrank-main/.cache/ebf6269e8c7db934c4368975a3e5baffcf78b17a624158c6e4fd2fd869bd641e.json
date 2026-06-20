@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the shattered glass of the car's side mirror, directly supporting the claim of damage.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "glass_shatter",
+  "object_part": "side_mirror",
+  "claim_status": "supported",
+  "claim_status_justification": "The image clearly shows the side mirror glass is extensively shattered.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

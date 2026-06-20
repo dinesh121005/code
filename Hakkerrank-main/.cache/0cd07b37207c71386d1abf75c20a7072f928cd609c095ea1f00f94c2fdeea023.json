@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the package with visible water damage, supporting the customer's claim.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "water_damage",
+  "object_part": "box",
+  "claim_status": "supported",
+  "claim_status_justification": "The image displays significant dark, wet-looking stains and softened cardboard on the package, consistent with water damage.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows a significant crack and extensive damage on the rear bumper of the claimed car.",
+  "risk_flags": [
+    "non_original_image",
+    "wrong_object",
+    "user_history_risk",
+    "manual_review_required"
+  ],
+  "issue_type": "crack",
+  "object_part": "rear_bumper",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly shows a significant crack and extensive damage on the rear bumper, supporting the customer's claim. Image img_2 shows a different car and appears to be a non-original image.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

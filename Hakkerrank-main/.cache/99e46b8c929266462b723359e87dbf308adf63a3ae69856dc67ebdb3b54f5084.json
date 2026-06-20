@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The laptop keyboard is clearly visible and can be inspected for liquid damage.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "none",
+  "object_part": "keyboard",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image shows the laptop keyboard to be clean and free of any visible liquid damage or stains.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 shows a closed package, not allowing assessment of its contents. Image 2 is a generic image showing items present, not the customer's specific package or evidence of a missing item.",
+  "risk_flags": [
+    "wrong_object_part",
+    "non_original_image",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "missing_part",
+  "object_part": "contents",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image 1 shows the exterior of a closed package. Image 2 is a generic image depicting items present in a package, not the specific package or evidence of a missing item relevant to the claim.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Images img_1, img_2, and img_3 provide clear visual evidence to assess the condition of both the front bumper and the left headlight.",
+  "risk_flags": [
+    "non_original_image",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "headlight",
+  "claim_status": "contradicted",
+  "claim_status_justification": "While image img_2 shows scratches on the front bumper, images img_1 and img_3 clearly show the left headlight to be intact and undamaged, contradicting the claim that the left headlight is affected.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_3"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

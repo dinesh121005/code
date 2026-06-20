@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image is a non-original stock photo with watermarks and depicts a heavily damaged car, not a specific scratch on the hood as claimed. The extensive damage visible makes it impossible to assess a minor scratch.",
+  "risk_flags": [
+    "non_original_image",
+    "claim_mismatch",
+    "damage_not_visible",
+    "user_history_risk"
+  ],
+  "issue_type": "broken_part",
+  "object_part": "hood",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image shows a severely damaged car with the hood extensively broken and bent, which contradicts the claim of a simple scratch on the hood. The image also contains 'Vecteezy' watermarks, indicating it is not an original photo of the customer's car.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "high"
+}

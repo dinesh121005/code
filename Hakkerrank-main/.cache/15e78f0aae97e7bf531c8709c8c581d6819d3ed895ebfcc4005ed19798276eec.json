@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The images show an external keyboard, not a laptop keyboard as claimed.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch"
+  ],
+  "issue_type": "missing_part",
+  "object_part": "keyboard",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Images show a missing keycap on an external keyboard, not the laptop keyboard that is the subject of the claim.",
+  "supporting_image_ids": [
+    "img_2"
+  ],
+  "valid_image": false,
+  "severity": "low"
+}

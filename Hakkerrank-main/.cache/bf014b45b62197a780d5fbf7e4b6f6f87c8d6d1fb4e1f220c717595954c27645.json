@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Images clearly show water on the package and the label, allowing assessment of both claimed conditions.",
+  "risk_flags": [
+    "user_history_risk",
+    "claim_mismatch"
+  ],
+  "issue_type": "none",
+  "object_part": "label",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The claim states 'wet box and unreadable label'. While the box is visibly wet, images img_1 and img_2 clearly show the shipping label is readable, contradicting the claim that the label became unreadable.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2",
+    "img_3"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

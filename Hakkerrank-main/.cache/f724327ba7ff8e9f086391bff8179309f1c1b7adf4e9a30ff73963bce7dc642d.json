@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image shows the front of the car with damage to the headlight and hood, but the claimed taillight is not visible to assess the crack.",
+  "risk_flags": [
+    "wrong_object_part",
+    "damage_not_visible",
+    "claim_mismatch"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The provided image displays the front of the car, not the rear taillight, making it impossible to verify the claim of a cracked taillight.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

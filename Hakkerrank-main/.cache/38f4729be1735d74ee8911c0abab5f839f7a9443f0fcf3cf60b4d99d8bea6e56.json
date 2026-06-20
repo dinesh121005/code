@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image displays a dented metal can, not the claimed crushed shipping box.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image shows a dented metal can, which is not the 'crushed shipping box' claimed by the customer.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

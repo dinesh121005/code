@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows water pooled on the laptop keyboard, directly supporting the claim of a water spill on the keyboard.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "water_damage",
+  "object_part": "keyboard",
+  "claim_status": "supported",
+  "claim_status_justification": "The image clearly shows water pooled on the laptop keyboard and surrounding area, directly supporting the claim of a water spill.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

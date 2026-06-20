@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows the laptop hinge casing separated and broken, providing sufficient evidence for the broken hinge claim.",
+  "risk_flags": [
+    "non_original_image",
+    "damage_not_visible"
+  ],
+  "issue_type": "broken_part",
+  "object_part": "hinge",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly shows the laptop hinge casing separated and broken. The claimed screen crack is not visible in any image. Images img_2 and img_3 are non-original stock photos and do not provide evidence.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

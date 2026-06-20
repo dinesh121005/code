@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image is blurry, which hinders a clear inspection of the claimed hail dents on the hood.",
+  "risk_flags": [
+    "blurry_image",
+    "user_history_risk"
+  ],
+  "issue_type": "dent",
+  "object_part": "hood",
+  "claim_status": "supported",
+  "claim_status_justification": "Multiple dents are visible on the car's hood, consistent with the claim of hail damage.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

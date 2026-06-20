@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows a scratch on the laptop body near the trackpad, supporting the claim of physical damage in that area.",
+  "risk_flags": [
+    "user_history_risk"
+  ],
+  "issue_type": "scratch",
+  "object_part": "body",
+  "claim_status": "supported",
+  "claim_status_justification": "A faint scratch is visible on the laptop's body, adjacent to the trackpad, consistent with the customer's claim of physical damage in that area.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "low"
+}

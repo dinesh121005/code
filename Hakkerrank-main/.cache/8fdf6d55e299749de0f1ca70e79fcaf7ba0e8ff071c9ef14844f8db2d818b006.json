@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The provided image is a non-original stock photo with watermarks and depicts a car with extensive, severe damage, making it impossible to identify or assess the claimed scratch on the hood.",
+  "risk_flags": [
+    "non_original_image",
+    "damage_not_visible",
+    "claim_mismatch"
+  ],
+  "issue_type": "scratch",
+  "object_part": "hood",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The image is a non-original stock photo and shows a car with severe damage, not a specific scratch on the hood, thus providing insufficient information to evaluate the claim.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": false,
+  "severity": "low"
+}

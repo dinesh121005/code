@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 shows a cracked tablet screen, not a laptop. Image 2 shows a laptop lid, but no crack is visible.",
+  "risk_flags": [
+    "wrong_object",
+    "damage_not_visible",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "lid",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Image 1 shows a cracked tablet screen, not a laptop. Image 2 shows a laptop lid with no visible crack.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

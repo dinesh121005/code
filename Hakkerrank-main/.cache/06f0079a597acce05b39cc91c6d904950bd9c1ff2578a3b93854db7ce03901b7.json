@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows multiple impact points and radiating cracks on the car's windshield, directly supporting the claim of a shattered windshield.",
+  "risk_flags": [
+    "non_original_image"
+  ],
+  "issue_type": "glass_shatter",
+  "object_part": "windshield",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly depicts multiple impact points and radiating cracks on the windshield, consistent with a stone impact and shatter. Image img_2 appears to be a generic stock photo and does not show the claimed damage.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

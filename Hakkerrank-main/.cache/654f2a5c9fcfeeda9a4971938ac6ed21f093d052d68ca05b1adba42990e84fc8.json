@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image does not show any crack on the trackpad.",
+  "risk_flags": [
+    "cropped_or_obstructed",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "trackpad",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image clearly shows the laptop trackpad, and no crack is visible on its surface.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

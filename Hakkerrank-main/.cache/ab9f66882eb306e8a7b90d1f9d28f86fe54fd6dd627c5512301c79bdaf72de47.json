@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image 1 shows a padded mailer, not a cardboard box. Image 2 shows a cardboard box, but no crushed corners are visible.",
+  "risk_flags": [
+    "wrong_object",
+    "damage_not_visible",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "package_corner",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Image 2 shows the cardboard box, and its corners appear intact with no visible crushing. Image 1 shows a padded mailer, which is not the claimed object.",
+  "supporting_image_ids": [
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the front bumper of the car with visible damage.",
+  "risk_flags": [
+    "claim_mismatch"
+  ],
+  "issue_type": "broken_part",
+  "object_part": "front_bumper",
+  "claim_status": "supported",
+  "claim_status_justification": "The image clearly shows severe damage, including a large gash, dent, and broken section on the front bumper, which encompasses the claimed scratch.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

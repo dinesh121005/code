@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image provided shows a smartphone with a shattered screen, not a laptop as claimed.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The image displays a smartphone with a shattered screen, which does not match the claim of a laptop body crack.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

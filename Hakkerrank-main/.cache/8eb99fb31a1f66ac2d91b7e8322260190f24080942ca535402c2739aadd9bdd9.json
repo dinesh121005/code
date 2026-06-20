@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image 1 clearly shows a torn seal on the package, supporting the claim of a torn-open package.",
+  "risk_flags": [
+    "text_instruction_present",
+    "possible_manipulation",
+    "user_history_risk"
+  ],
+  "issue_type": "torn_packaging",
+  "object_part": "seal",
+  "claim_status": "supported",
+  "claim_status_justification": "Image 1 clearly shows the package seal is torn and the underlying cardboard is damaged, consistent with the claim.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

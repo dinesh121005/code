@@ -1,0 +1,21 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "Image img_1 shows the claimed object part but is taken in low light, obscuring potential damage. Image img_2 shows a different blue car with poor quality, and img_3 shows a red car, which is not the claimed object.",
+  "risk_flags": [
+    "low_light_or_glare",
+    "wrong_object",
+    "damage_not_visible",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "front_bumper",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "No damage is clearly visible on the front bumper of the blue car in img_1 due to low light. Img_2 shows a different blue car, and img_3 shows a red car, neither of which clearly supports the claim.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2",
+    "img_3"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

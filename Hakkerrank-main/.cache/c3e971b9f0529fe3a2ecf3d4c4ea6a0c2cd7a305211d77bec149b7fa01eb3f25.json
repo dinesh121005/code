@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_2 clearly shows a dent on the laptop's corner, supporting the claim.",
+  "risk_flags": [
+    "user_history_risk"
+  ],
+  "issue_type": "dent",
+  "object_part": "corner",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_2 clearly shows a dent on the laptop's corner, matching the customer's claim.",
+  "supporting_image_ids": [
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

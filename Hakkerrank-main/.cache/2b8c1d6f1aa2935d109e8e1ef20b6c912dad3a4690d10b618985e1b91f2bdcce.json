@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the inside of the opened package, allowing assessment of its contents.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "missing_part",
+  "object_part": "contents",
+  "claim_status": "supported",
+  "claim_status_justification": "The image displays the open package filled with packing material, but no product is visible inside, supporting the claim of missing contents.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the laptop trackpad and a visible scratch, meeting the requirement to inspect surface damage.",
+  "risk_flags": [
+    "non_original_image"
+  ],
+  "issue_type": "scratch",
+  "object_part": "trackpad",
+  "claim_status": "supported",
+  "claim_status_justification": "A faint scratch is visible on the trackpad surface, as claimed.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "low"
+}

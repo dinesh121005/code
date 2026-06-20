@@ -1,0 +1,19 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The claimed object part (rear bumper) is not visible in the provided images.",
+  "risk_flags": [
+    "wrong_object_part",
+    "damage_not_visible",
+    "claim_mismatch"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Neither image clearly shows the rear bumper to assess the claimed dent. Image 1 shows damage to the side/quarter panel, not the rear bumper. Image 2 shows the front of a different car.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

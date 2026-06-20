@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows significant tearing and damage to the tape and cardboard on the sealed side of the package, supporting the claim of torn packaging.",
+  "risk_flags": [
+    "text_instruction_present"
+  ],
+  "issue_type": "torn_packaging",
+  "object_part": "seal",
+  "claim_status": "supported",
+  "claim_status_justification": "The image displays extensive tearing on the tape and underlying cardboard of the package's sealed side, consistent with the claim of torn packaging.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

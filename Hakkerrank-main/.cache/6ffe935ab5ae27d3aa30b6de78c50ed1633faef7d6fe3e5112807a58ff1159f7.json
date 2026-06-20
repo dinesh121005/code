@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The two provided images contradict each other regarding the presence of the claimed liquid stain on the laptop screen. Image 1 shows severe patterns consistent with liquid damage, while Image 2 shows the screen as clear and undamaged.",
+  "risk_flags": [
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "screen",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image 1 shows widespread patterns on the laptop screen consistent with a liquid stain or damage. However, Image 2, taken from a wider angle of the same laptop, shows the screen as completely clear and undamaged, directly contradicting Image 1. This contradiction, combined with the customer's stated confusion about reflection versus actual damage, makes it impossible to determine the claim status.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "unknown"
+}

@@ -1,0 +1,21 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The provided images directly contradict each other regarding the presence of damage on the windshield, making it impossible to verify the claim.",
+  "risk_flags": [
+    "claim_mismatch",
+    "possible_manipulation",
+    "non_original_image",
+    "manual_review_required",
+    "user_history_risk"
+  ],
+  "issue_type": "unknown",
+  "object_part": "windshield",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "Image img_1 shows a severely cracked windshield, while image img_2 shows an intact, undamaged windshield. This direct contradiction prevents a conclusive assessment of the claim.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

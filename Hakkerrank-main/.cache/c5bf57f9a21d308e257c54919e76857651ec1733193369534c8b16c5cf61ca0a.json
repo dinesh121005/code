@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Images 1 and 3 clearly show the black car door, allowing for inspection of the claimed dent. Image 2 shows a dented door, but it is on a different colored car.",
+  "risk_flags": [
+    "wrong_object",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "dent",
+  "object_part": "door",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Images 1 and 3 show the black car door without any visible dent. Image 2 shows a significant dent, but it is on a silver/grey car door, not the black car door claimed.",
+  "supporting_image_ids": [
+    "none"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

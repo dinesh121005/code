@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows the package seal, which is the claimed object part.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "none",
+  "object_part": "seal",
+  "claim_status": "contradicted",
+  "claim_status_justification": "The package seal is visible and appears intact, not torn open as claimed.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

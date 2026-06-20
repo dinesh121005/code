@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows the claimed left side mirror of the car is severely broken.",
+  "risk_flags": [
+    "non_original_image",
+    "wrong_object",
+    "user_history_risk"
+  ],
+  "issue_type": "broken_part",
+  "object_part": "side_mirror",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 clearly shows the left side mirror of the car is severely broken and shattered, directly supporting the claim. Image img_2 shows a different, undamaged car mirror and is not relevant evidence.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

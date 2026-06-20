@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image 2 clearly shows the laptop keyboard, allowing for inspection of the claimed damage. Image 1 shows an external keyboard, which is not the claimed object.",
+  "risk_flags": [
+    "wrong_object_part",
+    "claim_mismatch",
+    "user_history_risk"
+  ],
+  "issue_type": "none",
+  "object_part": "keyboard",
+  "claim_status": "contradicted",
+  "claim_status_justification": "Image 2 clearly shows the laptop keyboard with all keys present and no visible damage, directly contradicting the claim of a missing or broken key. Image 1 shows an external keyboard, which is not the claimed object.",
+  "supporting_image_ids": [
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "none"
+}

@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image 1 clearly shows the shipping label on a heavily crushed package, with the label itself being creased and damaged, consistent with the claim.",
+  "risk_flags": [
+    "user_history_risk",
+    "wrong_object",
+    "wrong_object_part"
+  ],
+  "issue_type": "crushed_packaging",
+  "object_part": "label",
+  "claim_status": "supported",
+  "claim_status_justification": "Image 1 shows the shipping label on a heavily crushed package, with the label itself being creased and damaged, supporting the claim of a damaged label.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "high"
+}

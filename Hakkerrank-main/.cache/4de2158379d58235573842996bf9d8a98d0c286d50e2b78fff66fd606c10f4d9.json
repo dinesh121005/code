@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": false,
+  "evidence_standard_met_reason": "The image does not show the car's headlight, which is the claimed damaged part.",
+  "risk_flags": [
+    "wrong_object_part",
+    "damage_not_visible"
+  ],
+  "issue_type": "unknown",
+  "object_part": "unknown",
+  "claim_status": "not_enough_information",
+  "claim_status_justification": "The provided image shows the side and rear of the car, but the front headlight, where the crack is claimed, is not visible.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": false,
+  "severity": "unknown"
+}

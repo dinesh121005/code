@@ -1,0 +1,16 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "The image clearly shows dents and scratches on the rear bumper and quarter panel of the car, supporting the claim of bumper damage.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "dent",
+  "object_part": "rear_bumper",
+  "claim_status": "supported",
+  "claim_status_justification": "The image displays multiple dents and scratches on the rear bumper and adjacent quarter panel of the silver car, consistent with the customer's claim of 'bumper damage' from being 'tapped from behind'.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

@@ -1,0 +1,17 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Both images clearly show the package with a crushed and torn corner, directly supporting the customer's claim.",
+  "risk_flags": [
+    "none"
+  ],
+  "issue_type": "crushed_packaging",
+  "object_part": "package_corner",
+  "claim_status": "supported",
+  "claim_status_justification": "Images img_1 and img_2 both clearly show a significant crush and tear on one corner of the package.",
+  "supporting_image_ids": [
+    "img_1",
+    "img_2"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}

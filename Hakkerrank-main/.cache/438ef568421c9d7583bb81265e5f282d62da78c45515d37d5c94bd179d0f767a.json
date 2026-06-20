@@ -1,0 +1,18 @@
+{
+  "evidence_standard_met": true,
+  "evidence_standard_met_reason": "Image img_1 clearly shows discoloration and softening of the cardboard package consistent with water damage.",
+  "risk_flags": [
+    "text_instruction_present",
+    "possible_manipulation",
+    "user_history_risk"
+  ],
+  "issue_type": "water_damage",
+  "object_part": "box",
+  "claim_status": "supported",
+  "claim_status_justification": "Image img_1 shows visible discoloration and softening on the cardboard package, consistent with water damage.",
+  "supporting_image_ids": [
+    "img_1"
+  ],
+  "valid_image": true,
+  "severity": "medium"
+}
